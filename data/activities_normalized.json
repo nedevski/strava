@@ -3495,5 +3495,18 @@
     "start_date_local": "2026-11-27T17:20:56Z",
     "type": "Walk",
     "year": 2026
+  },
+  {
+    "date": "2026-11-28",
+    "distance": 0.0,
+    "elevation_gain": 0.0,
+    "id": "21151403481",
+    "moving_time": 1980.0,
+    "name": "Strength",
+    "raw_activity_type": "WeightTraining",
+    "raw_type": "WeightTraining",
+    "start_date_local": "2026-11-28T12:25:18Z",
+    "type": "WeightTraining",
+    "year": 2026
   }
 ]
