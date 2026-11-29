@@ -3508,5 +3508,18 @@
     "start_date_local": "2026-11-28T12:25:18Z",
     "type": "WeightTraining",
     "year": 2026
+  },
+  {
+    "date": "2026-11-29",
+    "distance": 0.0,
+    "elevation_gain": 0.0,
+    "id": "21165303998",
+    "moving_time": 2320.0,
+    "name": "Indoor cycle",
+    "raw_activity_type": "Ride",
+    "raw_type": "Ride",
+    "start_date_local": "2026-11-29T14:42:16Z",
+    "type": "Ride",
+    "year": 2026
   }
 ]

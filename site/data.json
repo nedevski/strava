@@ -2429,6 +2429,15 @@
       "type": "WeightTraining",
       "url": "https://www.strava.com/activities/21151403481",
       "year": 2026
+    },
+    {
+      "date": "2026-11-29",
+      "hour": 14,
+      "name": "Indoor cycle",
+      "subtype": "Ride",
+      "type": "Ride",
+      "url": "https://www.strava.com/activities/21165303998",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -3737,6 +3746,15 @@
           "distance": 15705.1,
           "elevation_gain": 6.2,
           "moving_time": 3297.0
+        },
+        "2026-11-29": {
+          "activity_ids": [
+            "21165303998"
+          ],
+          "count": 1,
+          "distance": 0.0,
+          "elevation_gain": 0.0,
+          "moving_time": 2320.0
         }
       },
       "Run": {
@@ -4615,7 +4633,7 @@
       }
     }
   },
-  "generated_at": "2026-11-28T21:55:35.405189+00:00",
+  "generated_at": "2026-11-29T21:57:42.097370+00:00",
   "other_bucket": "OtherSports",
   "profile_url": "https://www.strava.com/athletes/8353858",
   "repo": "nedevski/strava",
