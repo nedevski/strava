@@ -3521,5 +3521,18 @@
     "start_date_local": "2026-11-29T14:42:16Z",
     "type": "Ride",
     "year": 2026
+  },
+  {
+    "date": "2026-11-30",
+    "distance": 1970.0,
+    "elevation_gain": 0.0,
+    "id": "21181200868",
+    "moving_time": 1602.0,
+    "name": "Daily steps remainder \ud83e\uddca\u2744\ufe0f",
+    "raw_activity_type": "Walk",
+    "raw_type": "Walk",
+    "start_date_local": "2026-11-30T22:17:45Z",
+    "type": "Walk",
+    "year": 2026
   }
 ]
