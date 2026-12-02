@@ -2447,6 +2447,33 @@
       "type": "Walk",
       "url": "https://www.strava.com/activities/21181200868",
       "year": 2026
+    },
+    {
+      "date": "2026-12-01",
+      "hour": 7,
+      "name": "Komatevo walk \u2744\ufe0f\ud83e\uddca\ud83e\udd77\ud83c\udffb",
+      "subtype": "Walk",
+      "type": "Walk",
+      "url": "https://www.strava.com/activities/21185045278",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-02",
+      "hour": 10,
+      "name": "Morning Weight Training",
+      "subtype": "WeightTraining",
+      "type": "WeightTraining",
+      "url": "https://www.strava.com/activities/21199018721",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-02",
+      "hour": 9,
+      "name": "Knee warmup",
+      "subtype": "Ride",
+      "type": "Ride",
+      "url": "https://www.strava.com/activities/21199018861",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -3764,6 +3791,15 @@
           "distance": 0.0,
           "elevation_gain": 0.0,
           "moving_time": 2320.0
+        },
+        "2026-12-02": {
+          "activity_ids": [
+            "21199018861"
+          ],
+          "count": 1,
+          "distance": 0.0,
+          "elevation_gain": 0.0,
+          "moving_time": 1060.0
         }
       },
       "Run": {
@@ -4249,6 +4285,15 @@
           "distance": 1970.0,
           "elevation_gain": 0.0,
           "moving_time": 1602.0
+        },
+        "2026-12-01": {
+          "activity_ids": [
+            "21185045278"
+          ],
+          "count": 1,
+          "distance": 3782.8,
+          "elevation_gain": 6.1,
+          "moving_time": 3629.0
         }
       },
       "WeightTraining": {
@@ -4647,11 +4692,20 @@
           "distance": 0.0,
           "elevation_gain": 0.0,
           "moving_time": 1980.0
+        },
+        "2026-12-02": {
+          "activity_ids": [
+            "21199018721"
+          ],
+          "count": 1,
+          "distance": 0.0,
+          "elevation_gain": 0.0,
+          "moving_time": 2320.0
         }
       }
     }
   },
-  "generated_at": "2026-12-01T05:14:49.495736+00:00",
+  "generated_at": "2026-12-02T12:44:22.904078+00:00",
   "other_bucket": "OtherSports",
   "profile_url": "https://www.strava.com/athletes/8353858",
   "repo": "nedevski/strava",
