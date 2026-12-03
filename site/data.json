@@ -2474,6 +2474,15 @@
       "type": "Ride",
       "url": "https://www.strava.com/activities/21199018861",
       "year": 2026
+    },
+    {
+      "date": "2026-12-03",
+      "hour": 7,
+      "name": "Outdoor walk",
+      "subtype": "Walk",
+      "type": "Walk",
+      "url": "https://www.strava.com/activities/21210740305",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -4294,6 +4303,15 @@
           "distance": 3782.8,
           "elevation_gain": 6.1,
           "moving_time": 3629.0
+        },
+        "2026-12-03": {
+          "activity_ids": [
+            "21210740305"
+          ],
+          "count": 1,
+          "distance": 3565.0,
+          "elevation_gain": 6.1,
+          "moving_time": 2959.0
         }
       },
       "WeightTraining": {
@@ -4705,7 +4723,7 @@
       }
     }
   },
-  "generated_at": "2026-12-02T12:44:22.904078+00:00",
+  "generated_at": "2026-12-03T16:56:13.099164+00:00",
   "other_bucket": "OtherSports",
   "profile_url": "https://www.strava.com/athletes/8353858",
   "repo": "nedevski/strava",

@@ -3573,5 +3573,18 @@
     "start_date_local": "2026-12-02T09:47:50Z",
     "type": "Ride",
     "year": 2026
+  },
+  {
+    "date": "2026-12-03",
+    "distance": 3565.0,
+    "elevation_gain": 6.1,
+    "id": "21210740305",
+    "moving_time": 2959.0,
+    "name": "Outdoor walk",
+    "raw_activity_type": "Walk",
+    "raw_type": "Walk",
+    "start_date_local": "2026-12-03T07:10:37Z",
+    "type": "Walk",
+    "year": 2026
   }
 ]
