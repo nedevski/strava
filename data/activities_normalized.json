@@ -3599,5 +3599,31 @@
     "start_date_local": "2026-12-04T07:39:40Z",
     "type": "Walk",
     "year": 2026
+  },
+  {
+    "date": "2026-12-05",
+    "distance": 0.0,
+    "elevation_gain": 0.0,
+    "id": "21234118668",
+    "moving_time": 3140.0,
+    "name": "Morning Weight Training",
+    "raw_activity_type": "WeightTraining",
+    "raw_type": "WeightTraining",
+    "start_date_local": "2026-12-05T09:54:57Z",
+    "type": "WeightTraining",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-05",
+    "distance": 0.0,
+    "elevation_gain": 0.0,
+    "id": "21234319103",
+    "moving_time": 1115.0,
+    "name": "Indoor ride",
+    "raw_activity_type": "Ride",
+    "raw_type": "Ride",
+    "start_date_local": "2026-12-05T10:52:39Z",
+    "type": "Ride",
+    "year": 2026
   }
 ]

@@ -2492,6 +2492,24 @@
       "type": "Walk",
       "url": "https://www.strava.com/activities/21222511633",
       "year": 2026
+    },
+    {
+      "date": "2026-12-05",
+      "hour": 9,
+      "name": "Morning Weight Training",
+      "subtype": "WeightTraining",
+      "type": "WeightTraining",
+      "url": "https://www.strava.com/activities/21234118668",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-05",
+      "hour": 10,
+      "name": "Indoor ride",
+      "subtype": "Ride",
+      "type": "Ride",
+      "url": "https://www.strava.com/activities/21234319103",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -3818,6 +3836,15 @@
           "distance": 0.0,
           "elevation_gain": 0.0,
           "moving_time": 1060.0
+        },
+        "2026-12-05": {
+          "activity_ids": [
+            "21234319103"
+          ],
+          "count": 1,
+          "distance": 0.0,
+          "elevation_gain": 0.0,
+          "moving_time": 1115.0
         }
       },
       "Run": {
@@ -4737,11 +4764,20 @@
           "distance": 0.0,
           "elevation_gain": 0.0,
           "moving_time": 2320.0
+        },
+        "2026-12-05": {
+          "activity_ids": [
+            "21234118668"
+          ],
+          "count": 1,
+          "distance": 0.0,
+          "elevation_gain": 0.0,
+          "moving_time": 3140.0
         }
       }
     }
   },
-  "generated_at": "2026-12-04T22:13:34.248067+00:00",
+  "generated_at": "2026-12-05T22:02:53.632834+00:00",
   "other_bucket": "OtherSports",
   "profile_url": "https://www.strava.com/athletes/8353858",
   "repo": "nedevski/strava",
