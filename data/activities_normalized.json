@@ -3625,5 +3625,18 @@
     "start_date_local": "2026-12-05T10:52:39Z",
     "type": "Ride",
     "year": 2026
+  },
+  {
+    "date": "2026-12-06",
+    "distance": 4410.0,
+    "elevation_gain": 120.1,
+    "id": "21252589011",
+    "moving_time": 3866.0,
+    "name": "Hamster wheel walk",
+    "raw_activity_type": "Walk",
+    "raw_type": "Walk",
+    "start_date_local": "2026-12-06T17:45:27Z",
+    "type": "Walk",
+    "year": 2026
   }
 ]

@@ -2510,6 +2510,15 @@
       "type": "Ride",
       "url": "https://www.strava.com/activities/21234319103",
       "year": 2026
+    },
+    {
+      "date": "2026-12-06",
+      "hour": 17,
+      "name": "Hamster wheel walk",
+      "subtype": "Walk",
+      "type": "Walk",
+      "url": "https://www.strava.com/activities/21252589011",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -4357,6 +4366,15 @@
           "distance": 3840.0,
           "elevation_gain": 8.3,
           "moving_time": 2975.0
+        },
+        "2026-12-06": {
+          "activity_ids": [
+            "21252589011"
+          ],
+          "count": 1,
+          "distance": 4410.0,
+          "elevation_gain": 120.1,
+          "moving_time": 3866.0
         }
       },
       "WeightTraining": {
@@ -4777,7 +4795,7 @@
       }
     }
   },
-  "generated_at": "2026-12-05T22:02:53.632834+00:00",
+  "generated_at": "2026-12-06T22:06:51.668985+00:00",
   "other_bucket": "OtherSports",
   "profile_url": "https://www.strava.com/athletes/8353858",
   "repo": "nedevski/strava",
