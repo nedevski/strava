@@ -2537,6 +2537,15 @@
       "type": "Walk",
       "url": "https://www.strava.com/activities/21269208783",
       "year": 2026
+    },
+    {
+      "date": "2026-12-09",
+      "hour": 15,
+      "name": "Strength",
+      "subtype": "WeightTraining",
+      "type": "WeightTraining",
+      "url": "https://www.strava.com/activities/21285551428",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -4827,11 +4836,20 @@
           "distance": 0.0,
           "elevation_gain": 0.0,
           "moving_time": 3140.0
+        },
+        "2026-12-09": {
+          "activity_ids": [
+            "21285551428"
+          ],
+          "count": 1,
+          "distance": 0.0,
+          "elevation_gain": 0.0,
+          "moving_time": 2470.0
         }
       }
     }
   },
-  "generated_at": "2026-12-09T01:01:55.963008+00:00",
+  "generated_at": "2026-12-10T05:20:13.747870+00:00",
   "other_bucket": "OtherSports",
   "profile_url": "https://www.strava.com/athletes/8353858",
   "repo": "nedevski/strava",
