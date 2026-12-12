@@ -3690,5 +3690,18 @@
     "start_date_local": "2026-12-10T07:43:19Z",
     "type": "Walk",
     "year": 2026
+  },
+  {
+    "date": "2026-12-11",
+    "distance": 3990.0,
+    "elevation_gain": 4.9,
+    "id": "21308085311",
+    "moving_time": 2952.0,
+    "name": "Walk",
+    "raw_activity_type": "Walk",
+    "raw_type": "Walk",
+    "start_date_local": "2026-12-11T14:01:25Z",
+    "type": "Walk",
+    "year": 2026
   }
 ]
