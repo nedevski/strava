@@ -100,12 +100,30 @@
       "year": 2025
     },
     {
+      "date": "2025-05-25",
+      "hour": 11,
+      "name": "Lunch Weight Training",
+      "subtype": "WeightTraining",
+      "type": "WeightTraining",
+      "url": "https://www.strava.com/activities/21323494930",
+      "year": 2025
+    },
+    {
       "date": "2025-05-27",
       "hour": 18,
       "name": "Avocado run",
       "subtype": "Ride",
       "type": "Ride",
       "url": "https://www.strava.com/activities/14611850764",
+      "year": 2025
+    },
+    {
+      "date": "2025-05-27",
+      "hour": 9,
+      "name": "Morning Weight Training",
+      "subtype": "WeightTraining",
+      "type": "WeightTraining",
+      "url": "https://www.strava.com/activities/21323495455",
       "year": 2025
     },
     {
@@ -133,6 +151,15 @@
       "subtype": "Ride",
       "type": "Ride",
       "url": "https://www.strava.com/activities/14653982023",
+      "year": 2025
+    },
+    {
+      "date": "2025-05-31",
+      "hour": 11,
+      "name": "Lunch Weight Training",
+      "subtype": "WeightTraining",
+      "type": "WeightTraining",
+      "url": "https://www.strava.com/activities/21323495850",
       "year": 2025
     },
     {
@@ -172,6 +199,24 @@
       "year": 2025
     },
     {
+      "date": "2025-06-03",
+      "hour": 8,
+      "name": "Morning Weight Training",
+      "subtype": "WeightTraining",
+      "type": "WeightTraining",
+      "url": "https://www.strava.com/activities/21323496636",
+      "year": 2025
+    },
+    {
+      "date": "2025-06-05",
+      "hour": 9,
+      "name": "Morning Weight Training",
+      "subtype": "WeightTraining",
+      "type": "WeightTraining",
+      "url": "https://www.strava.com/activities/21323496997",
+      "year": 2025
+    },
+    {
       "date": "2025-06-06",
       "hour": 18,
       "name": "Outdoor cycle",
@@ -196,6 +241,24 @@
       "subtype": "Ride",
       "type": "Ride",
       "url": "https://www.strava.com/activities/14733779654",
+      "year": 2025
+    },
+    {
+      "date": "2025-06-08",
+      "hour": 12,
+      "name": "Lunch Weight Training",
+      "subtype": "WeightTraining",
+      "type": "WeightTraining",
+      "url": "https://www.strava.com/activities/21323497525",
+      "year": 2025
+    },
+    {
+      "date": "2025-06-12",
+      "hour": 9,
+      "name": "Morning Weight Training",
+      "subtype": "WeightTraining",
+      "type": "WeightTraining",
+      "url": "https://www.strava.com/activities/21323498346",
       "year": 2025
     },
     {
@@ -235,6 +298,15 @@
       "year": 2025
     },
     {
+      "date": "2025-06-13",
+      "hour": 8,
+      "name": "Morning Ride",
+      "subtype": "Ride",
+      "type": "Ride",
+      "url": "https://www.strava.com/activities/21323529084",
+      "year": 2025
+    },
+    {
       "date": "2025-06-16",
       "hour": 9,
       "name": "Gym",
@@ -262,6 +334,15 @@
       "year": 2025
     },
     {
+      "date": "2025-06-16",
+      "hour": 9,
+      "name": "Morning Weight Training",
+      "subtype": "WeightTraining",
+      "type": "WeightTraining",
+      "url": "https://www.strava.com/activities/21323529574",
+      "year": 2025
+    },
+    {
       "date": "2025-06-17",
       "hour": 13,
       "name": "Outdoor cycle, but it's hot af",
@@ -286,6 +367,15 @@
       "subtype": "Ride",
       "type": "Ride",
       "url": "https://www.strava.com/activities/14842807450",
+      "year": 2025
+    },
+    {
+      "date": "2025-06-18",
+      "hour": 9,
+      "name": "Morning Weight Training",
+      "subtype": "WeightTraining",
+      "type": "WeightTraining",
+      "url": "https://www.strava.com/activities/21323530271",
       "year": 2025
     },
     {
@@ -424,6 +514,15 @@
       "year": 2025
     },
     {
+      "date": "2025-07-06",
+      "hour": 17,
+      "name": "Afternoon Weight Training",
+      "subtype": "WeightTraining",
+      "type": "WeightTraining",
+      "url": "https://www.strava.com/activities/21323499045",
+      "year": 2025
+    },
+    {
       "date": "2025-07-08",
       "hour": 9,
       "name": "Hot as balls",
@@ -520,6 +619,42 @@
       "subtype": "Ride",
       "type": "Ride",
       "url": "https://www.strava.com/activities/15627717667",
+      "year": 2025
+    },
+    {
+      "date": "2025-08-29",
+      "hour": 17,
+      "name": "Afternoon Weight Training",
+      "subtype": "WeightTraining",
+      "type": "WeightTraining",
+      "url": "https://www.strava.com/activities/21323499555",
+      "year": 2025
+    },
+    {
+      "date": "2025-09-01",
+      "hour": 9,
+      "name": "Morning Weight Training",
+      "subtype": "WeightTraining",
+      "type": "WeightTraining",
+      "url": "https://www.strava.com/activities/21323500122",
+      "year": 2025
+    },
+    {
+      "date": "2025-09-02",
+      "hour": 9,
+      "name": "Morning Weight Training",
+      "subtype": "WeightTraining",
+      "type": "WeightTraining",
+      "url": "https://www.strava.com/activities/21323500765",
+      "year": 2025
+    },
+    {
+      "date": "2025-09-04",
+      "hour": 9,
+      "name": "Morning Weight Training",
+      "subtype": "WeightTraining",
+      "type": "WeightTraining",
+      "url": "https://www.strava.com/activities/21323501051",
       "year": 2025
     },
     {
@@ -736,6 +871,24 @@
       "subtype": "WeightTraining",
       "type": "WeightTraining",
       "url": "https://www.strava.com/activities/16607477638",
+      "year": 2025
+    },
+    {
+      "date": "2025-12-05",
+      "hour": 10,
+      "name": "Morning Weight Training",
+      "subtype": "WeightTraining",
+      "type": "WeightTraining",
+      "url": "https://www.strava.com/activities/21323501885",
+      "year": 2025
+    },
+    {
+      "date": "2025-12-07",
+      "hour": 11,
+      "name": "Lunch Weight Training",
+      "subtype": "WeightTraining",
+      "type": "WeightTraining",
+      "url": "https://www.strava.com/activities/21323502587",
       "year": 2025
     },
     {
@@ -1513,6 +1666,15 @@
       "year": 2026
     },
     {
+      "date": "2026-08-25",
+      "hour": 11,
+      "name": "Lunch Weight Training",
+      "subtype": "WeightTraining",
+      "type": "WeightTraining",
+      "url": "https://www.strava.com/activities/21323503197",
+      "year": 2026
+    },
+    {
       "date": "2026-08-26",
       "hour": 7,
       "name": "Recovery ride",
@@ -1627,6 +1789,15 @@
       "subtype": "WeightTraining",
       "type": "WeightTraining",
       "url": "https://www.strava.com/activities/20099524240",
+      "year": 2026
+    },
+    {
+      "date": "2026-09-10",
+      "hour": 20,
+      "name": "Evening Walk",
+      "subtype": "Walk",
+      "type": "Walk",
+      "url": "https://www.strava.com/activities/21323503610",
       "year": 2026
     },
     {
@@ -2774,12 +2945,13 @@
             "14783971797",
             "14783971948",
             "14788266692",
-            "14789921161"
+            "14789921161",
+            "21323529084"
           ],
-          "count": 4,
-          "distance": 39210.7,
-          "elevation_gain": 21.900000000000002,
-          "moving_time": 7517.0
+          "count": 5,
+          "distance": 45140.7,
+          "elevation_gain": 26.700000000000003,
+          "moving_time": 8818.0
         },
         "2025-06-16": {
           "activity_ids": [
@@ -3285,6 +3457,132 @@
           "elevation_gain": 0.0,
           "moving_time": 2962.0
         },
+        "2025-05-25": {
+          "activity_ids": [
+            "21323494930"
+          ],
+          "count": 1,
+          "distance": 0.0,
+          "elevation_gain": 0.0,
+          "moving_time": 3604.0
+        },
+        "2025-05-27": {
+          "activity_ids": [
+            "21323495455"
+          ],
+          "count": 1,
+          "distance": 0.0,
+          "elevation_gain": 0.0,
+          "moving_time": 2851.0
+        },
+        "2025-05-31": {
+          "activity_ids": [
+            "21323495850"
+          ],
+          "count": 1,
+          "distance": 0.0,
+          "elevation_gain": 0.0,
+          "moving_time": 2513.0
+        },
+        "2025-06-03": {
+          "activity_ids": [
+            "21323496636"
+          ],
+          "count": 1,
+          "distance": 0.0,
+          "elevation_gain": 0.0,
+          "moving_time": 2406.0
+        },
+        "2025-06-05": {
+          "activity_ids": [
+            "21323496997"
+          ],
+          "count": 1,
+          "distance": 0.0,
+          "elevation_gain": 0.0,
+          "moving_time": 2890.0
+        },
+        "2025-06-08": {
+          "activity_ids": [
+            "21323497525"
+          ],
+          "count": 1,
+          "distance": 0.0,
+          "elevation_gain": 0.0,
+          "moving_time": 3603.0
+        },
+        "2025-06-12": {
+          "activity_ids": [
+            "21323498346"
+          ],
+          "count": 1,
+          "distance": 0.0,
+          "elevation_gain": 0.0,
+          "moving_time": 3604.0
+        },
+        "2025-06-16": {
+          "activity_ids": [
+            "21323529574"
+          ],
+          "count": 1,
+          "distance": 0.0,
+          "elevation_gain": 0.0,
+          "moving_time": 2404.0
+        },
+        "2025-06-18": {
+          "activity_ids": [
+            "21323530271"
+          ],
+          "count": 1,
+          "distance": 0.0,
+          "elevation_gain": 0.0,
+          "moving_time": 4808.0
+        },
+        "2025-07-06": {
+          "activity_ids": [
+            "21323499045"
+          ],
+          "count": 1,
+          "distance": 0.0,
+          "elevation_gain": 0.0,
+          "moving_time": 3214.0
+        },
+        "2025-08-29": {
+          "activity_ids": [
+            "21323499555"
+          ],
+          "count": 1,
+          "distance": 0.0,
+          "elevation_gain": 0.0,
+          "moving_time": 1629.0
+        },
+        "2025-09-01": {
+          "activity_ids": [
+            "21323500122"
+          ],
+          "count": 1,
+          "distance": 0.0,
+          "elevation_gain": 0.0,
+          "moving_time": 1738.0
+        },
+        "2025-09-02": {
+          "activity_ids": [
+            "21323500765"
+          ],
+          "count": 1,
+          "distance": 0.0,
+          "elevation_gain": 0.0,
+          "moving_time": 2778.0
+        },
+        "2025-09-04": {
+          "activity_ids": [
+            "21323501051"
+          ],
+          "count": 1,
+          "distance": 0.0,
+          "elevation_gain": 0.0,
+          "moving_time": 2445.0
+        },
         "2025-11-30": {
           "activity_ids": [
             "16607477638"
@@ -3293,6 +3591,24 @@
           "distance": 0.0,
           "elevation_gain": 0.0,
           "moving_time": 2195.0
+        },
+        "2025-12-05": {
+          "activity_ids": [
+            "21323501885"
+          ],
+          "count": 1,
+          "distance": 0.0,
+          "elevation_gain": 0.0,
+          "moving_time": 2548.0
+        },
+        "2025-12-07": {
+          "activity_ids": [
+            "21323502587"
+          ],
+          "count": 1,
+          "distance": 0.0,
+          "elevation_gain": 0.0,
+          "moving_time": 3004.0
         }
       }
     },
@@ -4257,6 +4573,15 @@
           "elevation_gain": 24.6,
           "moving_time": 4354.0
         },
+        "2026-09-10": {
+          "activity_ids": [
+            "21323503610"
+          ],
+          "count": 1,
+          "distance": 4390.0,
+          "elevation_gain": 2.1,
+          "moving_time": 2981.0
+        },
         "2026-09-14": {
           "activity_ids": [
             "20176276164"
@@ -4801,6 +5126,15 @@
           "elevation_gain": 0.0,
           "moving_time": 2140.0
         },
+        "2026-08-25": {
+          "activity_ids": [
+            "21323503197"
+          ],
+          "count": 1,
+          "distance": 0.0,
+          "elevation_gain": 0.0,
+          "moving_time": 2976.0
+        },
         "2026-08-27": {
           "activity_ids": [
             "19919242067"
@@ -5101,7 +5435,7 @@
       }
     }
   },
-  "generated_at": "2026-12-12T19:09:36.388794+00:00",
+  "generated_at": "2026-12-12T19:21:44.987257+00:00",
   "other_bucket": "OtherSports",
   "profile_url": "https://www.strava.com/athletes/8353858",
   "repo": "nedevski/strava",

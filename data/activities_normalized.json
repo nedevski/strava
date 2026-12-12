@@ -143,6 +143,19 @@
     "year": 2025
   },
   {
+    "date": "2025-05-25",
+    "distance": 0.0,
+    "elevation_gain": 0.0,
+    "id": "21323494930",
+    "moving_time": 3604.0,
+    "name": "Lunch Weight Training",
+    "raw_activity_type": "WeightTraining",
+    "raw_type": "WeightTraining",
+    "start_date_local": "2025-05-25T11:31:42Z",
+    "type": "WeightTraining",
+    "year": 2025
+  },
+  {
     "date": "2025-05-27",
     "distance": 11731.5,
     "elevation_gain": 14.8,
@@ -153,6 +166,19 @@
     "raw_type": "Ride",
     "start_date_local": "2025-05-27T18:10:21Z",
     "type": "Ride",
+    "year": 2025
+  },
+  {
+    "date": "2025-05-27",
+    "distance": 0.0,
+    "elevation_gain": 0.0,
+    "id": "21323495455",
+    "moving_time": 2851.0,
+    "name": "Morning Weight Training",
+    "raw_activity_type": "WeightTraining",
+    "raw_type": "WeightTraining",
+    "start_date_local": "2025-05-27T09:18:30Z",
+    "type": "WeightTraining",
     "year": 2025
   },
   {
@@ -192,6 +218,19 @@
     "raw_type": "Ride",
     "start_date_local": "2025-05-31T18:30:53Z",
     "type": "Ride",
+    "year": 2025
+  },
+  {
+    "date": "2025-05-31",
+    "distance": 0.0,
+    "elevation_gain": 0.0,
+    "id": "21323495850",
+    "moving_time": 2513.0,
+    "name": "Lunch Weight Training",
+    "raw_activity_type": "WeightTraining",
+    "raw_type": "WeightTraining",
+    "start_date_local": "2025-05-31T11:47:53Z",
+    "type": "WeightTraining",
     "year": 2025
   },
   {
@@ -247,6 +286,32 @@
     "year": 2025
   },
   {
+    "date": "2025-06-03",
+    "distance": 0.0,
+    "elevation_gain": 0.0,
+    "id": "21323496636",
+    "moving_time": 2406.0,
+    "name": "Morning Weight Training",
+    "raw_activity_type": "WeightTraining",
+    "raw_type": "WeightTraining",
+    "start_date_local": "2025-06-03T08:56:13Z",
+    "type": "WeightTraining",
+    "year": 2025
+  },
+  {
+    "date": "2025-06-05",
+    "distance": 0.0,
+    "elevation_gain": 0.0,
+    "id": "21323496997",
+    "moving_time": 2890.0,
+    "name": "Morning Weight Training",
+    "raw_activity_type": "WeightTraining",
+    "raw_type": "WeightTraining",
+    "start_date_local": "2025-06-05T09:50:30Z",
+    "type": "WeightTraining",
+    "year": 2025
+  },
+  {
     "date": "2025-06-06",
     "distance": 11856.3,
     "elevation_gain": 52.4,
@@ -283,6 +348,32 @@
     "raw_type": "Ride",
     "start_date_local": "2025-06-08T15:01:19Z",
     "type": "Ride",
+    "year": 2025
+  },
+  {
+    "date": "2025-06-08",
+    "distance": 0.0,
+    "elevation_gain": 0.0,
+    "id": "21323497525",
+    "moving_time": 3603.0,
+    "name": "Lunch Weight Training",
+    "raw_activity_type": "WeightTraining",
+    "raw_type": "WeightTraining",
+    "start_date_local": "2025-06-08T12:05:43Z",
+    "type": "WeightTraining",
+    "year": 2025
+  },
+  {
+    "date": "2025-06-12",
+    "distance": 0.0,
+    "elevation_gain": 0.0,
+    "id": "21323498346",
+    "moving_time": 3604.0,
+    "name": "Morning Weight Training",
+    "raw_activity_type": "WeightTraining",
+    "raw_type": "WeightTraining",
+    "start_date_local": "2025-06-12T09:14:50Z",
+    "type": "WeightTraining",
     "year": 2025
   },
   {
@@ -338,6 +429,19 @@
     "year": 2025
   },
   {
+    "date": "2025-06-13",
+    "distance": 5930.0,
+    "elevation_gain": 4.8,
+    "id": "21323529084",
+    "moving_time": 1301.0,
+    "name": "Morning Ride",
+    "raw_activity_type": "Ride",
+    "raw_type": "Ride",
+    "start_date_local": "2025-06-13T08:35:27Z",
+    "type": "Ride",
+    "year": 2025
+  },
+  {
     "date": "2025-06-16",
     "distance": 8969.2,
     "elevation_gain": 3.0,
@@ -377,6 +481,19 @@
     "year": 2025
   },
   {
+    "date": "2025-06-16",
+    "distance": 0.0,
+    "elevation_gain": 0.0,
+    "id": "21323529574",
+    "moving_time": 2404.0,
+    "name": "Morning Weight Training",
+    "raw_activity_type": "WeightTraining",
+    "raw_type": "WeightTraining",
+    "start_date_local": "2025-06-16T09:17:19Z",
+    "type": "WeightTraining",
+    "year": 2025
+  },
+  {
     "date": "2025-06-17",
     "distance": 11624.0,
     "elevation_gain": 7.9,
@@ -413,6 +530,19 @@
     "raw_type": "Ride",
     "start_date_local": "2025-06-18T22:24:06Z",
     "type": "Ride",
+    "year": 2025
+  },
+  {
+    "date": "2025-06-18",
+    "distance": 0.0,
+    "elevation_gain": 0.0,
+    "id": "21323530271",
+    "moving_time": 4808.0,
+    "name": "Morning Weight Training",
+    "raw_activity_type": "WeightTraining",
+    "raw_type": "WeightTraining",
+    "start_date_local": "2025-06-18T09:34:30Z",
+    "type": "WeightTraining",
     "year": 2025
   },
   {
@@ -611,6 +741,19 @@
     "year": 2025
   },
   {
+    "date": "2025-07-06",
+    "distance": 0.0,
+    "elevation_gain": 0.0,
+    "id": "21323499045",
+    "moving_time": 3214.0,
+    "name": "Afternoon Weight Training",
+    "raw_activity_type": "WeightTraining",
+    "raw_type": "WeightTraining",
+    "start_date_local": "2025-07-06T17:58:07Z",
+    "type": "WeightTraining",
+    "year": 2025
+  },
+  {
     "date": "2025-07-08",
     "distance": 10671.5,
     "elevation_gain": 3.3,
@@ -751,6 +894,58 @@
     "raw_type": "Ride",
     "start_date_local": "2025-08-29T18:13:10Z",
     "type": "Ride",
+    "year": 2025
+  },
+  {
+    "date": "2025-08-29",
+    "distance": 0.0,
+    "elevation_gain": 0.0,
+    "id": "21323499555",
+    "moving_time": 1629.0,
+    "name": "Afternoon Weight Training",
+    "raw_activity_type": "WeightTraining",
+    "raw_type": "WeightTraining",
+    "start_date_local": "2025-08-29T17:42:28Z",
+    "type": "WeightTraining",
+    "year": 2025
+  },
+  {
+    "date": "2025-09-01",
+    "distance": 0.0,
+    "elevation_gain": 0.0,
+    "id": "21323500122",
+    "moving_time": 1738.0,
+    "name": "Morning Weight Training",
+    "raw_activity_type": "WeightTraining",
+    "raw_type": "WeightTraining",
+    "start_date_local": "2025-09-01T09:43:03Z",
+    "type": "WeightTraining",
+    "year": 2025
+  },
+  {
+    "date": "2025-09-02",
+    "distance": 0.0,
+    "elevation_gain": 0.0,
+    "id": "21323500765",
+    "moving_time": 2778.0,
+    "name": "Morning Weight Training",
+    "raw_activity_type": "WeightTraining",
+    "raw_type": "WeightTraining",
+    "start_date_local": "2025-09-02T09:29:11Z",
+    "type": "WeightTraining",
+    "year": 2025
+  },
+  {
+    "date": "2025-09-04",
+    "distance": 0.0,
+    "elevation_gain": 0.0,
+    "id": "21323501051",
+    "moving_time": 2445.0,
+    "name": "Morning Weight Training",
+    "raw_activity_type": "WeightTraining",
+    "raw_type": "WeightTraining",
+    "start_date_local": "2025-09-04T09:15:49Z",
+    "type": "WeightTraining",
     "year": 2025
   },
   {
@@ -1062,6 +1257,32 @@
     "raw_activity_type": "Workout",
     "raw_type": "WeightTraining",
     "start_date_local": "2025-11-30T12:22:21Z",
+    "type": "WeightTraining",
+    "year": 2025
+  },
+  {
+    "date": "2025-12-05",
+    "distance": 0.0,
+    "elevation_gain": 0.0,
+    "id": "21323501885",
+    "moving_time": 2548.0,
+    "name": "Morning Weight Training",
+    "raw_activity_type": "WeightTraining",
+    "raw_type": "WeightTraining",
+    "start_date_local": "2025-12-05T10:42:28Z",
+    "type": "WeightTraining",
+    "year": 2025
+  },
+  {
+    "date": "2025-12-07",
+    "distance": 0.0,
+    "elevation_gain": 0.0,
+    "id": "21323502587",
+    "moving_time": 3004.0,
+    "name": "Lunch Weight Training",
+    "raw_activity_type": "WeightTraining",
+    "raw_type": "WeightTraining",
+    "start_date_local": "2025-12-07T11:14:59Z",
     "type": "WeightTraining",
     "year": 2025
   },
@@ -2184,6 +2405,19 @@
     "year": 2026
   },
   {
+    "date": "2026-08-25",
+    "distance": 0.0,
+    "elevation_gain": 0.0,
+    "id": "21323503197",
+    "moving_time": 2976.0,
+    "name": "Lunch Weight Training",
+    "raw_activity_type": "WeightTraining",
+    "raw_type": "WeightTraining",
+    "start_date_local": "2026-08-25T11:09:25Z",
+    "type": "WeightTraining",
+    "year": 2026
+  },
+  {
     "date": "2026-08-26",
     "distance": 30112.3,
     "elevation_gain": 22.7,
@@ -2350,6 +2584,19 @@
     "raw_type": "WeightTraining",
     "start_date_local": "2026-09-09T11:23:58Z",
     "type": "WeightTraining",
+    "year": 2026
+  },
+  {
+    "date": "2026-09-10",
+    "distance": 4390.0,
+    "elevation_gain": 2.1,
+    "id": "21323503610",
+    "moving_time": 2981.0,
+    "name": "Evening Walk",
+    "raw_activity_type": "Walk",
+    "raw_type": "Walk",
+    "start_date_local": "2026-09-10T20:49:00Z",
+    "type": "Walk",
     "year": 2026
   },
   {
