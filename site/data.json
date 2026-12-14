@@ -2843,6 +2843,24 @@
       "type": "Walk",
       "url": "https://www.strava.com/activities/21322615937",
       "year": 2026
+    },
+    {
+      "date": "2026-12-13",
+      "hour": 9,
+      "name": "Morning Ride",
+      "subtype": "Ride",
+      "type": "Ride",
+      "url": "https://www.strava.com/activities/21328612057",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-13",
+      "hour": 12,
+      "name": "Cinema walk",
+      "subtype": "Walk",
+      "type": "Walk",
+      "url": "https://www.strava.com/activities/21333858404",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -4413,6 +4431,15 @@
           "distance": 0.0,
           "elevation_gain": 0.0,
           "moving_time": 1115.0
+        },
+        "2026-12-13": {
+          "activity_ids": [
+            "21328612057"
+          ],
+          "count": 1,
+          "distance": 26210.0,
+          "elevation_gain": 26.7,
+          "moving_time": 6114.0
         }
       },
       "Run": {
@@ -4988,6 +5015,15 @@
           "distance": 2990.0,
           "elevation_gain": 4.5,
           "moving_time": 2382.0
+        },
+        "2026-12-13": {
+          "activity_ids": [
+            "21333858404"
+          ],
+          "count": 1,
+          "distance": 6740.0,
+          "elevation_gain": 20.8,
+          "moving_time": 6154.0
         }
       },
       "WeightTraining": {
@@ -5435,7 +5471,7 @@
       }
     }
   },
-  "generated_at": "2026-12-13T05:44:45.753325+00:00",
+  "generated_at": "2026-12-14T05:20:56.686412+00:00",
   "other_bucket": "OtherSports",
   "profile_url": "https://www.strava.com/athletes/8353858",
   "repo": "nedevski/strava",

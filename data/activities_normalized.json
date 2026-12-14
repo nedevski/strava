@@ -4106,5 +4106,31 @@
     "start_date_local": "2026-12-12T15:37:16Z",
     "type": "Walk",
     "year": 2026
+  },
+  {
+    "date": "2026-12-13",
+    "distance": 26210.0,
+    "elevation_gain": 26.7,
+    "id": "21328612057",
+    "moving_time": 6114.0,
+    "name": "Morning Ride",
+    "raw_activity_type": "Ride",
+    "raw_type": "Ride",
+    "start_date_local": "2026-12-13T09:57:28Z",
+    "type": "Ride",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-13",
+    "distance": 6740.0,
+    "elevation_gain": 20.8,
+    "id": "21333858404",
+    "moving_time": 6154.0,
+    "name": "Cinema walk",
+    "raw_activity_type": "Walk",
+    "raw_type": "Walk",
+    "start_date_local": "2026-12-13T12:53:52Z",
+    "type": "Walk",
+    "year": 2026
   }
 ]
