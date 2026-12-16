@@ -4171,5 +4171,18 @@
     "start_date_local": "2026-12-15T09:35:14Z",
     "type": "WeightTraining",
     "year": 2026
+  },
+  {
+    "date": "2026-12-16",
+    "distance": 3876.4,
+    "elevation_gain": 8.3,
+    "id": "21362496963",
+    "moving_time": 2719.0,
+    "name": "Morning Walk",
+    "raw_activity_type": "Walk",
+    "raw_type": "Walk",
+    "start_date_local": "2026-12-16T07:33:17Z",
+    "type": "Walk",
+    "year": 2026
   }
 ]
