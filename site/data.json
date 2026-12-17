@@ -2897,6 +2897,15 @@
       "type": "Walk",
       "url": "https://www.strava.com/activities/21362496963",
       "year": 2026
+    },
+    {
+      "date": "2026-12-17",
+      "hour": 9,
+      "name": "Morning Ride",
+      "subtype": "Ride",
+      "type": "Ride",
+      "url": "https://www.strava.com/activities/21375090518",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -4476,6 +4485,15 @@
           "distance": 26210.0,
           "elevation_gain": 26.7,
           "moving_time": 6114.0
+        },
+        "2026-12-17": {
+          "activity_ids": [
+            "21375090518"
+          ],
+          "count": 1,
+          "distance": 15090.0,
+          "elevation_gain": 42.6,
+          "moving_time": 4531.0
         }
       },
       "Run": {
@@ -5535,7 +5553,7 @@
       }
     }
   },
-  "generated_at": "2026-12-16T22:25:38.465296+00:00",
+  "generated_at": "2026-12-17T19:26:12.039142+00:00",
   "other_bucket": "OtherSports",
   "profile_url": "https://www.strava.com/athletes/8353858",
   "repo": "nedevski/strava",
