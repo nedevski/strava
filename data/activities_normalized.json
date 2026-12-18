@@ -4197,5 +4197,44 @@
     "start_date_local": "2026-12-17T09:21:34Z",
     "type": "Ride",
     "year": 2026
+  },
+  {
+    "date": "2026-12-17",
+    "distance": 3310.0,
+    "elevation_gain": 2.2,
+    "id": "21381453367",
+    "moving_time": 2223.0,
+    "name": "Night Walk",
+    "raw_activity_type": "Walk",
+    "raw_type": "Walk",
+    "start_date_local": "2026-12-17T21:59:03Z",
+    "type": "Walk",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-18",
+    "distance": 5940.0,
+    "elevation_gain": 10.6,
+    "id": "21384925953",
+    "moving_time": 4231.0,
+    "name": "Morning Walk",
+    "raw_activity_type": "Walk",
+    "raw_type": "Walk",
+    "start_date_local": "2026-12-18T07:31:11Z",
+    "type": "Walk",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-18",
+    "distance": 9168.9,
+    "elevation_gain": 103.0,
+    "id": "21386967445",
+    "moving_time": 2522.0,
+    "name": "New Bike Computer Test Ride",
+    "raw_activity_type": "Ride",
+    "raw_type": "Ride",
+    "start_date_local": "2026-12-18T12:50:47Z",
+    "type": "Ride",
+    "year": 2026
   }
 ]
