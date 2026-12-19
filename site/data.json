@@ -2933,6 +2933,24 @@
       "type": "Ride",
       "url": "https://www.strava.com/activities/21386967445",
       "year": 2026
+    },
+    {
+      "date": "2026-12-19",
+      "hour": 11,
+      "name": "Lunch Weight Training",
+      "subtype": "WeightTraining",
+      "type": "WeightTraining",
+      "url": "https://www.strava.com/activities/21396879011",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-19",
+      "hour": 12,
+      "name": "Print gift, eat doner",
+      "subtype": "Walk",
+      "type": "Walk",
+      "url": "https://www.strava.com/activities/21397816305",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -5151,6 +5169,15 @@
           "distance": 5940.0,
           "elevation_gain": 10.6,
           "moving_time": 4231.0
+        },
+        "2026-12-19": {
+          "activity_ids": [
+            "21397816305"
+          ],
+          "count": 1,
+          "distance": 2560.0,
+          "elevation_gain": 0.0,
+          "moving_time": 2568.0
         }
       },
       "WeightTraining": {
@@ -5603,11 +5630,20 @@
           "distance": 0.0,
           "elevation_gain": 0.0,
           "moving_time": 2712.0
+        },
+        "2026-12-19": {
+          "activity_ids": [
+            "21396879011"
+          ],
+          "count": 1,
+          "distance": 0.0,
+          "elevation_gain": 0.0,
+          "moving_time": 3030.0
         }
       }
     }
   },
-  "generated_at": "2026-12-18T19:20:26.308515+00:00",
+  "generated_at": "2026-12-19T18:56:39.717766+00:00",
   "other_bucket": "OtherSports",
   "profile_url": "https://www.strava.com/athletes/8353858",
   "repo": "nedevski/strava",

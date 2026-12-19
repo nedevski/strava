@@ -4236,5 +4236,31 @@
     "start_date_local": "2026-12-18T12:50:47Z",
     "type": "Ride",
     "year": 2026
+  },
+  {
+    "date": "2026-12-19",
+    "distance": 0.0,
+    "elevation_gain": 0.0,
+    "id": "21396879011",
+    "moving_time": 3030.0,
+    "name": "Lunch Weight Training",
+    "raw_activity_type": "WeightTraining",
+    "raw_type": "WeightTraining",
+    "start_date_local": "2026-12-19T11:51:05Z",
+    "type": "WeightTraining",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-19",
+    "distance": 2560.0,
+    "elevation_gain": 0.0,
+    "id": "21397816305",
+    "moving_time": 2568.0,
+    "name": "Print gift, eat doner",
+    "raw_activity_type": "Walk",
+    "raw_type": "Walk",
+    "start_date_local": "2026-12-19T12:49:53Z",
+    "type": "Walk",
+    "year": 2026
   }
 ]
