@@ -4262,5 +4262,44 @@
     "start_date_local": "2026-12-19T12:49:53Z",
     "type": "Walk",
     "year": 2026
+  },
+  {
+    "date": "2026-12-21",
+    "distance": 0.0,
+    "elevation_gain": 0.0,
+    "id": "21417486506",
+    "moving_time": 2925.0,
+    "name": "Morning Weight Training",
+    "raw_activity_type": "WeightTraining",
+    "raw_type": "WeightTraining",
+    "start_date_local": "2026-12-21T09:48:31Z",
+    "type": "WeightTraining",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-21",
+    "distance": 42681.5,
+    "elevation_gain": 307.0,
+    "id": "21420847029",
+    "moving_time": 7435.0,
+    "name": "\u041a\u0430\u0440\u043b\u043e\u0432\u043e <=> (\u0412\u043e\u0439\u043d\u044f\u0433\u043e\u0432\u043e - \u0412\u0435\u0434\u0440\u0430\u0440\u0435)",
+    "raw_activity_type": "Ride",
+    "raw_type": "Ride",
+    "start_date_local": "2026-12-21T14:21:36Z",
+    "type": "Ride",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-21",
+    "distance": 5870.0,
+    "elevation_gain": 3.2,
+    "id": "21423506909",
+    "moving_time": 4352.0,
+    "name": "D\u00f6ner/Metro walk",
+    "raw_activity_type": "Walk",
+    "raw_type": "Walk",
+    "start_date_local": "2026-12-21T19:25:11Z",
+    "type": "Walk",
+    "year": 2026
   }
 ]

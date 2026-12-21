@@ -2951,6 +2951,33 @@
       "type": "Walk",
       "url": "https://www.strava.com/activities/21397816305",
       "year": 2026
+    },
+    {
+      "date": "2026-12-21",
+      "hour": 9,
+      "name": "Morning Weight Training",
+      "subtype": "WeightTraining",
+      "type": "WeightTraining",
+      "url": "https://www.strava.com/activities/21417486506",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-21",
+      "hour": 14,
+      "name": "\u041a\u0430\u0440\u043b\u043e\u0432\u043e <=> (\u0412\u043e\u0439\u043d\u044f\u0433\u043e\u0432\u043e - \u0412\u0435\u0434\u0440\u0430\u0440\u0435)",
+      "subtype": "Ride",
+      "type": "Ride",
+      "url": "https://www.strava.com/activities/21420847029",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-21",
+      "hour": 19,
+      "name": "D\u00f6ner/Metro walk",
+      "subtype": "Walk",
+      "type": "Walk",
+      "url": "https://www.strava.com/activities/21423506909",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -4548,6 +4575,15 @@
           "distance": 9168.9,
           "elevation_gain": 103.0,
           "moving_time": 2522.0
+        },
+        "2026-12-21": {
+          "activity_ids": [
+            "21420847029"
+          ],
+          "count": 1,
+          "distance": 42681.5,
+          "elevation_gain": 307.0,
+          "moving_time": 7435.0
         }
       },
       "Run": {
@@ -5178,6 +5214,15 @@
           "distance": 2560.0,
           "elevation_gain": 0.0,
           "moving_time": 2568.0
+        },
+        "2026-12-21": {
+          "activity_ids": [
+            "21423506909"
+          ],
+          "count": 1,
+          "distance": 5870.0,
+          "elevation_gain": 3.2,
+          "moving_time": 4352.0
         }
       },
       "WeightTraining": {
@@ -5639,11 +5684,20 @@
           "distance": 0.0,
           "elevation_gain": 0.0,
           "moving_time": 3030.0
+        },
+        "2026-12-21": {
+          "activity_ids": [
+            "21417486506"
+          ],
+          "count": 1,
+          "distance": 0.0,
+          "elevation_gain": 0.0,
+          "moving_time": 2925.0
         }
       }
     }
   },
-  "generated_at": "2026-12-20T18:57:05.952636+00:00",
+  "generated_at": "2026-12-21T22:16:33.202158+00:00",
   "other_bucket": "OtherSports",
   "profile_url": "https://www.strava.com/athletes/8353858",
   "repo": "nedevski/strava",
