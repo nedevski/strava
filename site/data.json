@@ -2978,6 +2978,15 @@
       "type": "Walk",
       "url": "https://www.strava.com/activities/21423506909",
       "year": 2026
+    },
+    {
+      "date": "2026-12-22",
+      "hour": 19,
+      "name": "Merry Grinchmas Ride",
+      "subtype": "Ride",
+      "type": "Ride",
+      "url": "https://www.strava.com/activities/21435570675",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -4584,6 +4593,15 @@
           "distance": 42681.5,
           "elevation_gain": 307.0,
           "moving_time": 7435.0
+        },
+        "2026-12-22": {
+          "activity_ids": [
+            "21435570675"
+          ],
+          "count": 1,
+          "distance": 19526.7,
+          "elevation_gain": 61.0,
+          "moving_time": 5088.0
         }
       },
       "Run": {
@@ -5697,7 +5715,7 @@
       }
     }
   },
-  "generated_at": "2026-12-21T22:16:33.202158+00:00",
+  "generated_at": "2026-12-22T20:36:25.717758+00:00",
   "other_bucket": "OtherSports",
   "profile_url": "https://www.strava.com/athletes/8353858",
   "repo": "nedevski/strava",
