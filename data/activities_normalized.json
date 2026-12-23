@@ -4314,5 +4314,44 @@
     "start_date_local": "2026-12-22T19:43:26Z",
     "type": "Ride",
     "year": 2026
+  },
+  {
+    "date": "2026-12-22",
+    "distance": 3560.0,
+    "elevation_gain": 0.0,
+    "id": "21436280137",
+    "moving_time": 2738.0,
+    "name": "Merry Grinchmas Walk",
+    "raw_activity_type": "Walk",
+    "raw_type": "Walk",
+    "start_date_local": "2026-12-22T21:46:03Z",
+    "type": "Walk",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-23",
+    "distance": 0.0,
+    "elevation_gain": 0.0,
+    "id": "21440908779",
+    "moving_time": 3395.0,
+    "name": "Morning Weight Training",
+    "raw_activity_type": "WeightTraining",
+    "raw_type": "WeightTraining",
+    "start_date_local": "2026-12-23T10:53:38Z",
+    "type": "WeightTraining",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-23",
+    "distance": 8132.7,
+    "elevation_gain": 14.0,
+    "id": "21444295914",
+    "moving_time": 1897.0,
+    "name": "Barber Ride",
+    "raw_activity_type": "Ride",
+    "raw_type": "Ride",
+    "start_date_local": "2026-12-23T15:16:55Z",
+    "type": "Ride",
+    "year": 2026
   }
 ]

@@ -2987,6 +2987,33 @@
       "type": "Ride",
       "url": "https://www.strava.com/activities/21435570675",
       "year": 2026
+    },
+    {
+      "date": "2026-12-22",
+      "hour": 21,
+      "name": "Merry Grinchmas Walk",
+      "subtype": "Walk",
+      "type": "Walk",
+      "url": "https://www.strava.com/activities/21436280137",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-23",
+      "hour": 10,
+      "name": "Morning Weight Training",
+      "subtype": "WeightTraining",
+      "type": "WeightTraining",
+      "url": "https://www.strava.com/activities/21440908779",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-23",
+      "hour": 15,
+      "name": "Barber Ride",
+      "subtype": "Ride",
+      "type": "Ride",
+      "url": "https://www.strava.com/activities/21444295914",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -4602,6 +4629,15 @@
           "distance": 19526.7,
           "elevation_gain": 61.0,
           "moving_time": 5088.0
+        },
+        "2026-12-23": {
+          "activity_ids": [
+            "21444295914"
+          ],
+          "count": 1,
+          "distance": 8132.7,
+          "elevation_gain": 14.0,
+          "moving_time": 1897.0
         }
       },
       "Run": {
@@ -5241,6 +5277,15 @@
           "distance": 5870.0,
           "elevation_gain": 3.2,
           "moving_time": 4352.0
+        },
+        "2026-12-22": {
+          "activity_ids": [
+            "21436280137"
+          ],
+          "count": 1,
+          "distance": 3560.0,
+          "elevation_gain": 0.0,
+          "moving_time": 2738.0
         }
       },
       "WeightTraining": {
@@ -5711,11 +5756,20 @@
           "distance": 0.0,
           "elevation_gain": 0.0,
           "moving_time": 2925.0
+        },
+        "2026-12-23": {
+          "activity_ids": [
+            "21440908779"
+          ],
+          "count": 1,
+          "distance": 0.0,
+          "elevation_gain": 0.0,
+          "moving_time": 3395.0
         }
       }
     }
   },
-  "generated_at": "2026-12-22T20:36:25.717758+00:00",
+  "generated_at": "2026-12-23T20:16:33.410202+00:00",
   "other_bucket": "OtherSports",
   "profile_url": "https://www.strava.com/athletes/8353858",
   "repo": "nedevski/strava",
