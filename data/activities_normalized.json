@@ -4353,5 +4353,31 @@
     "start_date_local": "2026-12-23T15:16:55Z",
     "type": "Ride",
     "year": 2026
+  },
+  {
+    "date": "2026-12-23",
+    "distance": 2920.0,
+    "elevation_gain": 0.0,
+    "id": "21448068414",
+    "moving_time": 2021.0,
+    "name": "Night Walk \ud83c\udf27\ufe0f",
+    "raw_activity_type": "Walk",
+    "raw_type": "Walk",
+    "start_date_local": "2026-12-23T23:08:51Z",
+    "type": "Walk",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-24",
+    "distance": 3770.0,
+    "elevation_gain": 14.9,
+    "id": "21458291237",
+    "moving_time": 2821.0,
+    "name": "Silent Night Walk",
+    "raw_activity_type": "Walk",
+    "raw_type": "Walk",
+    "start_date_local": "2026-12-24T21:23:42Z",
+    "type": "Walk",
+    "year": 2026
   }
 ]
