@@ -3032,6 +3032,15 @@
       "type": "Walk",
       "url": "https://www.strava.com/activities/21458291237",
       "year": 2026
+    },
+    {
+      "date": "2026-12-25",
+      "hour": 15,
+      "name": "Christmas walk",
+      "subtype": "Walk",
+      "type": "Walk",
+      "url": "https://www.strava.com/activities/21464601361",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -5322,6 +5331,15 @@
           "distance": 3770.0,
           "elevation_gain": 14.9,
           "moving_time": 2821.0
+        },
+        "2026-12-25": {
+          "activity_ids": [
+            "21464601361"
+          ],
+          "count": 1,
+          "distance": 6780.0,
+          "elevation_gain": 22.9,
+          "moving_time": 4826.0
         }
       },
       "WeightTraining": {
@@ -5805,7 +5823,7 @@
       }
     }
   },
-  "generated_at": "2026-12-24T20:20:13.029832+00:00",
+  "generated_at": "2026-12-25T20:17:43.743621+00:00",
   "other_bucket": "OtherSports",
   "profile_url": "https://www.strava.com/athletes/8353858",
   "repo": "nedevski/strava",

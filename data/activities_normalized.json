@@ -4379,5 +4379,18 @@
     "start_date_local": "2026-12-24T21:23:42Z",
     "type": "Walk",
     "year": 2026
+  },
+  {
+    "date": "2026-12-25",
+    "distance": 6780.0,
+    "elevation_gain": 22.9,
+    "id": "21464601361",
+    "moving_time": 4826.0,
+    "name": "Christmas walk",
+    "raw_activity_type": "Walk",
+    "raw_type": "Walk",
+    "start_date_local": "2026-12-25T15:46:58Z",
+    "type": "Walk",
+    "year": 2026
   }
 ]
