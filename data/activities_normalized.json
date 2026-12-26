@@ -4392,5 +4392,31 @@
     "start_date_local": "2026-12-25T15:46:58Z",
     "type": "Walk",
     "year": 2026
+  },
+  {
+    "date": "2026-12-26",
+    "distance": 5020.0,
+    "elevation_gain": 37.5,
+    "id": "21474156963",
+    "moving_time": 3902.0,
+    "name": "Dog Walk",
+    "raw_activity_type": "Walk",
+    "raw_type": "Walk",
+    "start_date_local": "2026-12-26T15:02:37Z",
+    "type": "Walk",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-26",
+    "distance": 0.0,
+    "elevation_gain": 0.0,
+    "id": "21475857760",
+    "moving_time": 2590.0,
+    "name": "Strength",
+    "raw_activity_type": "WeightTraining",
+    "raw_type": "WeightTraining",
+    "start_date_local": "2026-12-26T17:58:51Z",
+    "type": "WeightTraining",
+    "year": 2026
   }
 ]

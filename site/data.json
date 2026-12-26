@@ -3041,6 +3041,24 @@
       "type": "Walk",
       "url": "https://www.strava.com/activities/21464601361",
       "year": 2026
+    },
+    {
+      "date": "2026-12-26",
+      "hour": 15,
+      "name": "Dog Walk",
+      "subtype": "Walk",
+      "type": "Walk",
+      "url": "https://www.strava.com/activities/21474156963",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-26",
+      "hour": 17,
+      "name": "Strength",
+      "subtype": "WeightTraining",
+      "type": "WeightTraining",
+      "url": "https://www.strava.com/activities/21475857760",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -5340,6 +5358,15 @@
           "distance": 6780.0,
           "elevation_gain": 22.9,
           "moving_time": 4826.0
+        },
+        "2026-12-26": {
+          "activity_ids": [
+            "21474156963"
+          ],
+          "count": 1,
+          "distance": 5020.0,
+          "elevation_gain": 37.5,
+          "moving_time": 3902.0
         }
       },
       "WeightTraining": {
@@ -5819,11 +5846,20 @@
           "distance": 0.0,
           "elevation_gain": 0.0,
           "moving_time": 3395.0
+        },
+        "2026-12-26": {
+          "activity_ids": [
+            "21475857760"
+          ],
+          "count": 1,
+          "distance": 0.0,
+          "elevation_gain": 0.0,
+          "moving_time": 2590.0
         }
       }
     }
   },
-  "generated_at": "2026-12-25T20:17:43.743621+00:00",
+  "generated_at": "2026-12-26T19:09:52.377178+00:00",
   "other_bucket": "OtherSports",
   "profile_url": "https://www.strava.com/athletes/8353858",
   "repo": "nedevski/strava",
