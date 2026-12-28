@@ -3059,6 +3059,15 @@
       "type": "WeightTraining",
       "url": "https://www.strava.com/activities/21475857760",
       "year": 2026
+    },
+    {
+      "date": "2026-12-27",
+      "hour": 22,
+      "name": "Phone Talk Walk",
+      "subtype": "Walk",
+      "type": "Walk",
+      "url": "https://www.strava.com/activities/21493046725",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -5367,6 +5376,15 @@
           "distance": 5020.0,
           "elevation_gain": 37.5,
           "moving_time": 3902.0
+        },
+        "2026-12-27": {
+          "activity_ids": [
+            "21493046725"
+          ],
+          "count": 1,
+          "distance": 8438.0,
+          "elevation_gain": 27.9,
+          "moving_time": 7519.0
         }
       },
       "WeightTraining": {
@@ -5859,7 +5877,7 @@
       }
     }
   },
-  "generated_at": "2026-12-27T19:15:35.130931+00:00",
+  "generated_at": "2026-12-28T23:59:23.179170+00:00",
   "other_bucket": "OtherSports",
   "profile_url": "https://www.strava.com/athletes/8353858",
   "repo": "nedevski/strava",

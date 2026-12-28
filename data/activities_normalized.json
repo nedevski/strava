@@ -4418,5 +4418,18 @@
     "start_date_local": "2026-12-26T17:58:51Z",
     "type": "WeightTraining",
     "year": 2026
+  },
+  {
+    "date": "2026-12-27",
+    "distance": 8438.0,
+    "elevation_gain": 27.9,
+    "id": "21493046725",
+    "moving_time": 7519.0,
+    "name": "Phone Talk Walk",
+    "raw_activity_type": "Walk",
+    "raw_type": "Walk",
+    "start_date_local": "2026-12-27T22:54:21Z",
+    "type": "Walk",
+    "year": 2026
   }
 ]
