@@ -3068,6 +3068,15 @@
       "type": "Walk",
       "url": "https://www.strava.com/activities/21493046725",
       "year": 2026
+    },
+    {
+      "date": "2026-12-29",
+      "hour": 16,
+      "name": "Afternoon Walk",
+      "subtype": "Walk",
+      "type": "Walk",
+      "url": "https://www.strava.com/activities/21511178765",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -5385,6 +5394,15 @@
           "distance": 8438.0,
           "elevation_gain": 27.9,
           "moving_time": 7519.0
+        },
+        "2026-12-29": {
+          "activity_ids": [
+            "21511178765"
+          ],
+          "count": 1,
+          "distance": 5500.0,
+          "elevation_gain": 11.8,
+          "moving_time": 4745.0
         }
       },
       "WeightTraining": {
@@ -5877,7 +5895,7 @@
       }
     }
   },
-  "generated_at": "2026-12-28T23:59:23.179170+00:00",
+  "generated_at": "2026-12-29T21:38:26.103510+00:00",
   "other_bucket": "OtherSports",
   "profile_url": "https://www.strava.com/athletes/8353858",
   "repo": "nedevski/strava",

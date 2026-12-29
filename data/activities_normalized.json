@@ -4431,5 +4431,18 @@
     "start_date_local": "2026-12-27T22:54:21Z",
     "type": "Walk",
     "year": 2026
+  },
+  {
+    "date": "2026-12-29",
+    "distance": 5500.0,
+    "elevation_gain": 11.8,
+    "id": "21511178765",
+    "moving_time": 4745.0,
+    "name": "Afternoon Walk",
+    "raw_activity_type": "Walk",
+    "raw_type": "Walk",
+    "start_date_local": "2026-12-29T16:20:51Z",
+    "type": "Walk",
+    "year": 2026
   }
 ]
