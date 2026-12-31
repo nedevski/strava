@@ -4470,5 +4470,31 @@
     "start_date_local": "2026-12-30T17:41:54Z",
     "type": "Walk",
     "year": 2026
+  },
+  {
+    "date": "2026-12-31",
+    "distance": 2070.0,
+    "elevation_gain": 8.6,
+    "id": "21534404641",
+    "moving_time": 1604.0,
+    "name": "Afternoon Walk",
+    "raw_activity_type": "Walk",
+    "raw_type": "Walk",
+    "start_date_local": "2026-12-31T15:03:35Z",
+    "type": "Walk",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-31",
+    "distance": 2628.6,
+    "elevation_gain": 7.0,
+    "id": "21537765382",
+    "moving_time": 550.0,
+    "name": "EMERGENCY BUTTER RIDE",
+    "raw_activity_type": "Ride",
+    "raw_type": "Ride",
+    "start_date_local": "2026-12-31T19:36:16Z",
+    "type": "Ride",
+    "year": 2026
   }
 ]
