@@ -4496,5 +4496,31 @@
     "start_date_local": "2026-12-31T19:36:16Z",
     "type": "Ride",
     "year": 2026
+  },
+  {
+    "date": "2026-12-31",
+    "distance": 3780.0,
+    "elevation_gain": 12.1,
+    "id": "21539819979",
+    "moving_time": 7737.0,
+    "name": "202\ud83e\udef26/7\ud83e\udef1 Walk",
+    "raw_activity_type": "Walk",
+    "raw_type": "Walk",
+    "start_date_local": "2026-12-31T22:00:57Z",
+    "type": "Walk",
+    "year": 2026
+  },
+  {
+    "date": "2027-01-01",
+    "distance": 51371.5,
+    "elevation_gain": 247.0,
+    "id": "21544277095",
+    "moving_time": 10971.0,
+    "name": "\u0427\u041d\u0413",
+    "raw_activity_type": "Ride",
+    "raw_type": "Ride",
+    "start_date_local": "2027-01-01T11:13:06Z",
+    "type": "Ride",
+    "year": 2027
   }
 ]
